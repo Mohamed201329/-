@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>محول العملات</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <div class="top">
+      <div>
+        <h1>محول العملات</h1>
+        <p>سعر الصرف الحالي + حفظ آخر عمليتين + وضع ليلي/نهاري.</p>
+      </div>
+      <button id="themeBtn" class="ghost" type="button">الوضع النهاري</button>
+    </div>
+
+    <div class="row">
+      <input id="amount" type="number" min="0" step="any" value="1" placeholder="المبلغ" />
+      <select id="fromCurrency"></select>
+    </div>
+
+    <div class="row">
+      <select id="toCurrency"></select>
+      <input id="searchCurrency" type="text" placeholder="ابحث عن عملة..." />
+    </div>
+
+    <div class="btns">
+      <button id="convertBtn">تحويل</button>
+      <button id="swapBtn" class="secondary" type="button">تبديل</button>
+      <button id="copyBtn" class="ghost" type="button">نسخ النتيجة</button>
+    </div>
+
+    <div id="error" class="box error" style="display:none"></div>
+
+    <div class="box">
+      <div>سعر الصرف الحالي</div>
+      <div id="rateText" class="big">-</div>
+      <div id="rateMeta" class="small">سيظهر هنا سعر الصرف الحالي.</div>
+    </div>
+
+    <div class="box">
+      <div>النتيجة</div>
+      <div id="resultText" class="big">-</div>
+      <div id="resultMeta" class="small">أدخل مبلغًا واضغط تحويل.</div>
+    </div>
+
+    <div class="box">
+      <div>آخر عمليتين محفوظتين</div>
+      <div id="history" class="history"></div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
